@@ -156,7 +156,7 @@
         <PackageReference Include="Gameloop.Vdf" Version="0.6.2" />
         <PackageReference Include="Gameloop.Vdf.JsonConverter" Version="0.2.1" />
         <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
-        <PackageReference Include="System.ServiceModel.Primitives" Version="8.0.0" />
+        <PackageReference Include="System.ServiceModel.Primitives" Version="10.1.0" />
     </ItemGroup>
     <ItemGroup>
         <Compile Update="Forms\DebugForm.cs">
